@@ -1,0 +1,15 @@
+.nav-link {
+  color: black !important;
+  padding-bottom: 3px;
+  text-decoration: none;
+  transition: 0.3s;
+  margin: 0 8px;
+}
+.nav-link:hover {
+  color: red !important;
+  border-bottom: 2px solid red;
+}
+.active-link {
+  color: red !important;
+  border-bottom: 2px solid red;
+}

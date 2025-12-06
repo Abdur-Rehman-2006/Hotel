@@ -1,0 +1,56 @@
+.booking-wrapper {
+  height: 100vh;
+  width: 100%;
+  background: url('/your-background-img.jpg') center/cover no-repeat;
+}
+
+.booking-box {
+  background: rgba(0, 0, 0, 0.6);
+  border: 2px solid red;
+  border-radius: 20px;
+  width: 420px;
+  backdrop-filter: blur(3px);
+}
+
+.title {
+  color: white;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.label {
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.input-wrapper {
+  position: relative;
+}
+
+.custom-input {
+  background: transparent !important;
+  border: 1.5px solid #ffffffa8 !important;
+  color: white !important;
+  padding: 12px 45px 12px 12px;
+  border-radius: 12px;
+}
+
+.custom-input::-webkit-calendar-picker-indicator {
+  opacity: 0;
+}
+
+.icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  color: white;
+  transform: translateY(-50%);
+}
+
+.book-btn {
+  padding: 15px;
+  border-radius: 40px;
+  font-size: 20px;
+  font-weight: 600;
+}

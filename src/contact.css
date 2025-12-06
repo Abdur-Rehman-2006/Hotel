@@ -1,0 +1,77 @@
+.contact-container {
+  width: 100%;
+  padding: 40px 80px;
+}
+
+.contact-title {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.line {
+  display: inline-block;
+  width: 25px;
+  height: 5px;
+  background: red;
+  border-radius: 3px;
+  margin: 0 10px;
+  transform: translateY(-5px) rotate(-15deg);
+}
+
+.contact-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.contact-form {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-box,
+.textarea-box {
+  width: 100%;
+  padding: 18px;
+  border-radius: 10px;
+  border: 1px solid #ffdede;
+  outline: none;
+  font-size: 16px;
+  background: #fff;
+}
+
+.input-box:focus,
+.textarea-box:focus {
+  border: 1px solid #ffb4b4;
+}
+
+.send-btn {
+  width: 180px;
+  padding: 15px 5px;
+  background: black;
+  color: #fff;
+  border-radius: 40px;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+}
+
+.send-btn:hover {
+  opacity: 0.8;
+}
+
+
+.contact-map {
+  width: 50%;
+}
+
+.contact-map iframe {
+  width: 100%;
+  height: 430px;
+  border-radius: 10px;
+}

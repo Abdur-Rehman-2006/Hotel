@@ -1,0 +1,122 @@
+.footer {
+  width: 100%;
+  background: #0c111d;
+  padding: 60px 80px;
+  color: white;
+  border-bottom: 5px solid red;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+
+.footer-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  border-bottom: 3px solid red;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+
+.footer-item {
+  font-size: 16px;
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-item i {
+  color: white;
+}
+
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  margin-top: 10px;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  color: white;
+  font-size: 16px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+
+.footer-links a:hover {
+  color: red;
+  text-decoration: underline;
+}
+
+.newsletter-input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 3px;
+  background: #f1f1f1;
+  outline: none;
+}
+
+.subscribe-btn {
+  padding: 12px 25px;
+  background: white;
+  border: none;
+  color: red;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+.subscribe-btn:hover {
+  background: red;
+  color: white;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  font-size: 22px;
+}
+
+.social-icons i {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.social-icons i:hover {
+  color: red;
+}
+
+
+.footer-bottom {
+  text-align: center;
+  color: white;
+  padding: 25px 0 10px 0;
+  font-size: 14px;
+  margin-top: 40px;
+}
+.social-icons a {
+  color: rgb(255, 214, 214);
+  font-size: 22px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: red;
+}
